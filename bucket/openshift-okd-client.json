@@ -1,12 +1,12 @@
 {
-    "version": "5.1.0-okd-scos.ec.2",
+    "version": "5.1.0-okd-scos.ec.8",
     "description": "OKD is the community distribution of Kubernetes optimized for continuous application development and multi-tenant deployment. OKD adds developer and operations-centric tools on top of Kubernetes to enable rapid application development, easy deployment and scaling, and long-term lifecycle maintenance for small and large teams.",
     "homepage": "https://okd.io",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openshift/okd/releases/download/5.1.0-okd-scos.ec.2/openshift-client-windows-5.1.0-okd-scos.ec.2.zip",
-            "hash": "85a5f9ce6163b604e68dec65b039fede160c436840b31571f37c318c2d82ab4f"
+            "url": "https://github.com/openshift/okd/releases/download/5.1.0-okd-scos.ec.8/openshift-client-windows-5.1.0-okd-scos.ec.8.zip",
+            "hash": "8421055c0cb777711ded1b0ed43ba19192f92ace9f34c4b7e44179ff4b7ceeaa"
         }
     },
     "bin": "oc.exe",
