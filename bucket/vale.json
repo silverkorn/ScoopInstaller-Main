@@ -1,12 +1,12 @@
 {
-    "version": "3.24.0",
+    "version": "3.32.0",
     "description": "A syntax-aware linter for prose",
     "homepage": "https://docs.errata.ai/vale/about",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/errata-ai/vale/releases/download/v3.24.0/vale_3.24.0_Windows_64-bit.zip",
-            "hash": "3a8884774973b6f2826877e1c6388a5feae4704ef88a9a9c912c77ce186990f3"
+            "url": "https://github.com/errata-ai/vale/releases/download/v3.32.0/vale_3.32.0_Windows_64-bit.zip",
+            "hash": "7d2015ac2e57b0b603b9d2ff36f4b8c6dbca082196902885cb4b926a29a93cb7"
         }
     },
     "bin": "vale.exe",
